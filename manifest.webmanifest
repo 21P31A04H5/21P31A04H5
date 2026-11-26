@@ -1,0 +1,11 @@
+{
+  "name": "APPSC RankMaster AI",
+  "short_name": "RankMaster",
+  "description": "Bilingual APPSC Group 1 and Group 2 preparation workspace",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f7f6fa",
+  "theme_color": "#35245f",
+  "icons": []
+}
