@@ -1,7 +1,5 @@
-name: Deploy RankMaster to GitHub Pages
+name: Optional RankMaster Pages deployment
 on:
-  push:
-    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
